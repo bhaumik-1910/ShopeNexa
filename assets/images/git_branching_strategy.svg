@@ -1,0 +1,302 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 760" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141929" />
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2438" />
+      <stop offset="100%" stop-color="#151928" />
+    </linearGradient>
+
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#818CF8" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#FBBF24" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#F87171" />
+    </marker>
+  </defs>
+
+  <rect width="1320" height="760" fill="url(#bg)" />
+
+  <!-- Title Header -->
+  <g transform="translate(50, 30)">
+    <text x="0" y="24" font-family="'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      ShopNexa Gitflow Branching &amp; Version Control Strategy
+    </text>
+    <rect x="680" y="6" width="130" height="24" rx="12" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-width="1" />
+    <text x="692" y="22" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" fill="#34D399" font-weight="700">Production Workflow</text>
+    <text x="0" y="48" font-family="'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">
+      Trunk-based Release Cycle, Conventional Commits, Peer-Review PRs, and Automated CI/CD Quality Gates
+    </text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LEFT: GITFLOW TIMELINE (Width: 830) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(50, 95)">
+    <rect x="0" y="0" width="830" height="625" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+
+    <!-- Branch Labels Column -->
+    <g transform="translate(24, 0)">
+      <!-- Main Branch Label -->
+      <g transform="translate(0, 45)">
+        <rect x="0" y="0" width="115" height="30" rx="6" fill="#0284C7" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1" />
+        <circle cx="16" cy="15" r="5" fill="#38BDF8" />
+        <text x="28" y="19" font-family="'Segoe UI', sans-serif" font-size="12" fill="#E0F2FE" font-weight="bold">main</text>
+      </g>
+
+      <!-- Hotfix Branch Label -->
+      <g transform="translate(0, 130)">
+        <rect x="0" y="0" width="115" height="30" rx="6" fill="#EF4444" fill-opacity="0.2" stroke="#F87171" stroke-width="1" />
+        <circle cx="16" cy="15" r="5" fill="#EF4444" />
+        <text x="28" y="19" font-family="'Segoe UI', sans-serif" font-size="12" fill="#FEE2E2" font-weight="bold">hotfix/*</text>
+      </g>
+
+      <!-- Release Branch Label -->
+      <g transform="translate(0, 215)">
+        <rect x="0" y="0" width="115" height="30" rx="6" fill="#8B5CF6" fill-opacity="0.2" stroke="#C084FC" stroke-width="1" />
+        <circle cx="16" cy="15" r="5" fill="#8B5CF6" />
+        <text x="28" y="19" font-family="'Segoe UI', sans-serif" font-size="12" fill="#F3E8FF" font-weight="bold">release/*</text>
+      </g>
+
+      <!-- Development Branch Label -->
+      <g transform="translate(0, 300)">
+        <rect x="0" y="0" width="115" height="30" rx="6" fill="#10B981" fill-opacity="0.2" stroke="#34D399" stroke-width="1" />
+        <circle cx="16" cy="15" r="5" fill="#10B981" />
+        <text x="28" y="19" font-family="'Segoe UI', sans-serif" font-size="12" fill="#D1FAE5" font-weight="bold">development</text>
+      </g>
+
+      <!-- Feature/Cart Label -->
+      <g transform="translate(0, 385)">
+        <rect x="0" y="0" width="115" height="30" rx="6" fill="#4F46E5" fill-opacity="0.2" stroke="#818CF8" stroke-width="1" />
+        <circle cx="16" cy="15" r="5" fill="#818CF8" />
+        <text x="28" y="19" font-family="'Segoe UI', sans-serif" font-size="11" fill="#E0E7FF" font-weight="bold">feat/cart</text>
+      </g>
+
+      <!-- Feature/Admin Label -->
+      <g transform="translate(0, 465)">
+        <rect x="0" y="0" width="115" height="30" rx="6" fill="#F59E0B" fill-opacity="0.2" stroke="#FBBF24" stroke-width="1" />
+        <circle cx="16" cy="15" r="5" fill="#F59E0B" />
+        <text x="28" y="19" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FEF3C7" font-weight="bold">feat/admin</text>
+      </g>
+
+      <!-- Feature/Payment Label -->
+      <g transform="translate(0, 545)">
+        <rect x="0" y="0" width="115" height="30" rx="6" fill="#EC4899" fill-opacity="0.2" stroke="#F472B6" stroke-width="1" />
+        <circle cx="16" cy="15" r="5" fill="#EC4899" />
+        <text x="28" y="19" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FCE7F3" font-weight="bold">feat/payment</text>
+      </g>
+    </g>
+
+    <!-- Branch Tracks -->
+    <!-- main track (y: 60) -->
+    <line x1="160" y1="60" x2="800" y2="60" stroke="#0284C7" stroke-width="2.5" stroke-opacity="0.5" />
+    <!-- development track (y: 315) -->
+    <line x1="160" y1="315" x2="800" y2="315" stroke="#10B981" stroke-width="2.5" stroke-opacity="0.5" />
+
+    <!-- Commits and Branching Paths -->
+    <!-- Initial Commit on development -->
+    <circle cx="200" cy="315" r="7" fill="#10B981" stroke="#ffffff" stroke-width="2" />
+    <text x="200" y="338" font-family="'Segoe UI', sans-serif" font-size="9" fill="#94A3B8" text-anchor="middle">init setup</text>
+
+    <!-- Branching to feat/cart -->
+    <path d="M 200 315 Q 230 400 260 400" fill="none" stroke="#818CF8" stroke-width="2.2" />
+    <line x1="260" y1="400" x2="380" y2="400" stroke="#818CF8" stroke-width="2.2" />
+    <circle cx="270" cy="400" r="6" fill="#818CF8" stroke="#ffffff" stroke-width="1.5" />
+    <text x="270" y="420" font-family="'Segoe UI', sans-serif" font-size="9" fill="#A5B4FC" text-anchor="middle">cart model</text>
+    <circle cx="340" cy="400" r="6" fill="#818CF8" stroke="#ffffff" stroke-width="1.5" />
+    <text x="340" y="420" font-family="'Segoe UI', sans-serif" font-size="9" fill="#A5B4FC" text-anchor="middle">coupons</text>
+    <path d="M 380 400 Q 410 315 430 315" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arrow-indigo)" />
+    <!-- PR Badge -->
+    <rect x="360" y="348" width="56" height="18" rx="4" fill="#4F46E5" />
+    <text x="388" y="361" font-family="'Segoe UI', sans-serif" font-size="9" fill="#ffffff" font-weight="bold" text-anchor="middle">PR #12 [OK]</text>
+
+    <!-- Branching to feat/admin -->
+    <path d="M 290 315 Q 315 480 340 480" fill="none" stroke="#FBBF24" stroke-width="2.2" />
+    <line x1="340" y1="480" x2="520" y2="480" stroke="#FBBF24" stroke-width="2.2" />
+    <circle cx="370" cy="480" r="6" fill="#FBBF24" stroke="#ffffff" stroke-width="1.5" />
+    <text x="370" y="502" font-family="'Segoe UI', sans-serif" font-size="9" fill="#FDE68A" text-anchor="middle">admin shell</text>
+    <circle cx="450" cy="480" r="6" fill="#FBBF24" stroke="#ffffff" stroke-width="1.5" />
+    <text x="450" y="502" font-family="'Segoe UI', sans-serif" font-size="9" fill="#FDE68A" text-anchor="middle">order desk</text>
+    <path d="M 520 480 Q 550 315 570 315" fill="none" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrow-amber)" />
+    <rect x="500" y="390" width="56" height="18" rx="4" fill="#D97706" />
+    <text x="528" y="403" font-family="'Segoe UI', sans-serif" font-size="9" fill="#ffffff" font-weight="bold" text-anchor="middle">PR #18 [OK]</text>
+
+    <!-- Branching to feat/payment -->
+    <path d="M 350 315 Q 380 560 410 560" fill="none" stroke="#F472B6" stroke-width="2.2" />
+    <line x1="410" y1="560" x2="620" y2="560" stroke="#F472B6" stroke-width="2.2" />
+    <circle cx="460" cy="560" r="6" fill="#F472B6" stroke="#ffffff" stroke-width="1.5" />
+    <text x="460" y="580" font-family="'Segoe UI', sans-serif" font-size="9" fill="#FBCFE8" text-anchor="middle">razorpay sdk</text>
+    <path d="M 620 560 Q 645 315 660 315" fill="none" stroke="#F472B6" stroke-width="2.2" />
+    <rect x="610" y="450" width="56" height="18" rx="4" fill="#DB2777" />
+    <text x="638" y="463" font-family="'Segoe UI', sans-serif" font-size="9" fill="#ffffff" font-weight="bold" text-anchor="middle">PR #21 [OK]</text>
+
+    <!-- Development Commits -->
+    <circle cx="290" cy="315" r="7" fill="#10B981" stroke="#ffffff" stroke-width="1.8" />
+    <circle cx="430" cy="315" r="8" fill="#10B981" stroke="#ffffff" stroke-width="2" />
+    <circle cx="570" cy="315" r="8" fill="#10B981" stroke="#ffffff" stroke-width="2" />
+    <circle cx="660" cy="315" r="8" fill="#10B981" stroke="#ffffff" stroke-width="2" />
+
+    <!-- Release 1.0.0 Flow -->
+    <path d="M 430 315 Q 450 230 470 230" fill="none" stroke="#C084FC" stroke-width="2.2" />
+    <line x1="470" y1="230" x2="520" y2="230" stroke="#C084FC" stroke-width="2.2" />
+    <circle cx="490" cy="230" r="6" fill="#C084FC" stroke="#ffffff" stroke-width="1.5" />
+    <text x="490" y="250" font-family="'Segoe UI', sans-serif" font-size="9" fill="#E9D5FF" text-anchor="middle">QA &amp; Bump</text>
+    <path d="M 520 230 Q 545 60 560 60" fill="none" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrow-cyan)" />
+    
+    <!-- Tag v1.0.0 on main -->
+    <circle cx="560" cy="60" r="9" fill="#0284C7" stroke="#ffffff" stroke-width="2.5" />
+    <g transform="translate(560, 16)">
+      <rect x="-40" y="0" width="80" height="22" rx="4" fill="#0284C7" stroke="#38BDF8" stroke-width="1" />
+      <text x="0" y="15" font-family="'Segoe UI', sans-serif" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">TAG v1.0.0</text>
+    </g>
+    <!-- Back-merge to development -->
+    <path d="M 520 230 Q 535 315 550 315" fill="none" stroke="#C084FC" stroke-width="1.8" stroke-dasharray="3,3" />
+
+    <!-- Hotfix 1.0.1 Flow -->
+    <path d="M 560 60 Q 585 145 610 145" fill="none" stroke="#F87171" stroke-width="2.2" />
+    <line x1="610" y1="145" x2="680" y2="145" stroke="#F87171" stroke-width="2.2" />
+    <circle cx="640" cy="145" r="6" fill="#F87171" stroke="#ffffff" stroke-width="1.5" />
+    <text x="640" y="166" font-family="'Segoe UI', sans-serif" font-size="9" fill="#FCA5A5" text-anchor="middle">auth fix</text>
+    <path d="M 680 145 Q 710 60 730 60" fill="none" stroke="#F87171" stroke-width="2.2" marker-end="url(#arrow-red)" />
+    <path d="M 680 145 Q 720 315 750 315" fill="none" stroke="#F87171" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arrow-red)" />
+
+    <!-- Tag v1.0.1 on main -->
+    <circle cx="730" cy="60" r="9" fill="#0284C7" stroke="#ffffff" stroke-width="2.5" />
+    <g transform="translate(730, 16)">
+      <rect x="-40" y="0" width="80" height="22" rx="4" fill="#0284C7" stroke="#38BDF8" stroke-width="1" />
+      <text x="0" y="15" font-family="'Segoe UI', sans-serif" font-size="11" fill="#ffffff" font-weight="bold" text-anchor="middle">TAG v1.0.1</text>
+    </g>
+
+    <!-- Legend Footer inside Gitflow Box -->
+    <g transform="translate(24, 600)">
+      <circle cx="10" cy="8" r="4" fill="#38BDF8" />
+      <text x="20" y="12" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">Production</text>
+      <circle cx="100" cy="8" r="4" fill="#F87171" />
+      <text x="110" y="12" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">Hotfix</text>
+      <circle cx="170" cy="8" r="4" fill="#C084FC" />
+      <text x="180" y="12" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">Release</text>
+      <circle cx="240" cy="8" r="4" fill="#10B981" />
+      <text x="250" y="12" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">Development</text>
+      <circle cx="340" cy="8" r="4" fill="#818CF8" />
+      <text x="350" y="12" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">Feature Sprint</text>
+      <line x1="450" y1="8" x2="480" y2="8" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3,3" />
+      <text x="486" y="12" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">Back-merge</text>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- RIGHT: POLICIES, CONVENTIONS & CI/CD PIPELINE (Width: 380) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(900, 95)">
+    <!-- Card 1: Conventional Commits Standard -->
+    <rect x="0" y="0" width="370" height="195" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    <g transform="translate(18, 16)">
+      <rect x="0" y="0" width="26" height="26" rx="6" fill="#10B981" fill-opacity="0.2" />
+      <!-- SVG checkmark path -->
+      <path d="M7 13 L11 17 L19 9" stroke="#34D399" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <text x="36" y="18" font-family="'Segoe UI', sans-serif" font-size="14" fill="#ffffff" font-weight="bold">Conventional Commits</text>
+      <text x="0" y="44" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#94A3B8">
+        Enforced format: &lt;type&gt;(&lt;scope&gt;): &lt;description&gt;
+      </text>
+
+      <g transform="translate(0, 56)">
+        <rect x="0" y="0" width="334" height="24" rx="4" fill="#1E293B" />
+        <text x="8" y="16" font-family="'Consolas', monospace" font-size="10" fill="#38BDF8">feat(cart):</text>
+        <text x="85" y="16" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">dynamic coupon calculator</text>
+
+        <rect x="0" y="28" width="334" height="24" rx="4" fill="#1E293B" />
+        <text x="8" y="44" font-family="'Consolas', monospace" font-size="10" fill="#F87171">fix(auth):</text>
+        <text x="80" y="44" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">google sign-in cancel crash</text>
+
+        <rect x="0" y="56" width="334" height="24" rx="4" fill="#1E293B" />
+        <text x="8" y="72" font-family="'Consolas', monospace" font-size="10" fill="#FBBF24">refactor(admin):</text>
+        <text x="120" y="72" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">order status state machine</text>
+
+        <rect x="0" y="84" width="334" height="24" rx="4" fill="#1E293B" />
+        <text x="8" y="100" font-family="'Consolas', monospace" font-size="10" fill="#C084FC">test(orders):</text>
+        <text x="100" y="100" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">add unit tests for stock check</text>
+      </g>
+    </g>
+
+    <!-- Card 2: Branch Protection Rules -->
+    <g transform="translate(0, 210)">
+      <rect x="0" y="0" width="370" height="175" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+      <g transform="translate(18, 16)">
+        <rect x="0" y="0" width="26" height="26" rx="6" fill="#38BDF8" fill-opacity="0.2" />
+        <!-- SVG Shield path -->
+        <path d="M13 6 L20 9 L20 15 C20 19 13 22 13 22 C13 22 6 19 6 15 L6 9 Z" stroke="#38BDF8" stroke-width="1.8" fill="none" />
+        <text x="36" y="18" font-family="'Segoe UI', sans-serif" font-size="14" fill="#ffffff" font-weight="bold">Branch Protection Policies</text>
+        
+        <g transform="translate(0, 36)">
+          <text x="0" y="16" font-family="'Segoe UI', sans-serif" font-size="11" fill="#E2E8F0">&#8226; Direct commits to main &amp; dev blocked</text>
+          <text x="0" y="38" font-family="'Segoe UI', sans-serif" font-size="11" fill="#E2E8F0">&#8226; Mandatory PR approval (Minimum 1 reviewer)</text>
+          <text x="0" y="60" font-family="'Segoe UI', sans-serif" font-size="11" fill="#E2E8F0">&#8226; Automated test pass requirement (100% green)</text>
+          <text x="0" y="82" font-family="'Segoe UI', sans-serif" font-size="11" fill="#E2E8F0">&#8226; Linear Git history enforced via Squash &amp; Merge</text>
+          <text x="0" y="104" font-family="'Segoe UI', sans-serif" font-size="11" fill="#E2E8F0">&#8226; Automatic stale branch deletion on PR close</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Card 3: CI/CD Quality Pipeline -->
+    <g transform="translate(0, 400)">
+      <rect x="0" y="0" width="370" height="225" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+      <g transform="translate(18, 16)">
+        <rect x="0" y="0" width="26" height="26" rx="6" fill="#F59E0B" fill-opacity="0.2" />
+        <!-- SVG Lightning path -->
+        <path d="M14 6 L8 15 L13 15 L12 21 L18 12 L13 12 Z" fill="#F59E0B" />
+        <text x="36" y="18" font-family="'Segoe UI', sans-serif" font-size="14" fill="#ffffff" font-weight="bold">GitHub Actions CI/CD Pipeline</text>
+
+        <!-- Pipeline Steps -->
+        <g transform="translate(0, 36)">
+          <!-- Step 1 -->
+          <rect x="0" y="0" width="334" height="34" rx="6" fill="#1E293B" stroke="#334155" />
+          <circle cx="18" cy="17" r="8" fill="#10B981" fill-opacity="0.2" />
+          <text x="15" y="21" font-family="'Segoe UI', sans-serif" font-size="10" fill="#34D399" font-weight="bold">1</text>
+          <text x="36" y="18" font-family="'Segoe UI', sans-serif" font-size="11" fill="#ffffff" font-weight="bold">flutter analyze</text>
+          <text x="36" y="28" font-family="'Segoe UI', sans-serif" font-size="9" fill="#94A3B8">Strict linter compliance (0 warnings)</text>
+          <text x="290" y="22" font-family="'Segoe UI', sans-serif" font-size="10" fill="#10B981" font-weight="bold">PASS [OK]</text>
+
+          <!-- Step 2 -->
+          <g transform="translate(0, 42)">
+            <rect x="0" y="0" width="334" height="34" rx="6" fill="#1E293B" stroke="#334155" />
+            <circle cx="18" cy="17" r="8" fill="#10B981" fill-opacity="0.2" />
+            <text x="15" y="21" font-family="'Segoe UI', sans-serif" font-size="10" fill="#34D399" font-weight="bold">2</text>
+            <text x="36" y="18" font-family="'Segoe UI', sans-serif" font-size="11" fill="#ffffff" font-weight="bold">flutter test --coverage</text>
+            <text x="36" y="28" font-family="'Segoe UI', sans-serif" font-size="9" fill="#94A3B8">Unit &amp; widget suite (&gt;=85% coverage)</text>
+            <text x="290" y="22" font-family="'Segoe UI', sans-serif" font-size="10" fill="#10B981" font-weight="bold">PASS [OK]</text>
+          </g>
+
+          <!-- Step 3 -->
+          <g transform="translate(0, 84)">
+            <rect x="0" y="0" width="334" height="34" rx="6" fill="#1E293B" stroke="#334155" />
+            <circle cx="18" cy="17" r="8" fill="#0284C7" fill-opacity="0.2" />
+            <text x="15" y="21" font-family="'Segoe UI', sans-serif" font-size="10" fill="#38BDF8" font-weight="bold">3</text>
+            <text x="36" y="18" font-family="'Segoe UI', sans-serif" font-size="11" fill="#ffffff" font-weight="bold">flutter build apk --release</text>
+            <text x="36" y="28" font-family="'Segoe UI', sans-serif" font-size="9" fill="#94A3B8">Obfuscated split-per-abi release build</text>
+            <text x="285" y="22" font-family="'Segoe UI', sans-serif" font-size="10" fill="#38BDF8" font-weight="bold">BUILD OK</text>
+          </g>
+
+          <!-- Step 4 -->
+          <g transform="translate(0, 126)">
+            <rect x="0" y="0" width="334" height="34" rx="6" fill="#1E293B" stroke="#334155" />
+            <circle cx="18" cy="17" r="8" fill="#8B5CF6" fill-opacity="0.2" />
+            <text x="15" y="21" font-family="'Segoe UI', sans-serif" font-size="10" fill="#A855F7" font-weight="bold">4</text>
+            <text x="36" y="18" font-family="'Segoe UI', sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Deploy &amp; Tag Release</text>
+            <text x="36" y="28" font-family="'Segoe UI', sans-serif" font-size="9" fill="#94A3B8">Firebase App Distribution &amp; Play Console</text>
+            <text x="280" y="22" font-family="'Segoe UI', sans-serif" font-size="10" fill="#A855F7" font-weight="bold">DEPLOY OK</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

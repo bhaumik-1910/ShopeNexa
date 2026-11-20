@@ -1,0 +1,390 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 980" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#11162a" />
+    </linearGradient>
+
+    <!-- Card Background -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161e31" />
+      <stop offset="100%" stop-color="#101524" />
+    </linearGradient>
+
+    <!-- Item Background -->
+    <linearGradient id="itemBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#172033" />
+    </linearGradient>
+
+    <!-- Column Gradients -->
+    <linearGradient id="col1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="col2Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="col3Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="col4Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1520" height="980" fill="url(#bg)" />
+
+  <!-- Top Title Banner -->
+  <g transform="translate(45, 24)">
+    <text x="0" y="24" font-family="'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      ShopNexa: Screen-Wise Detailed Flow Architecture (24 Mobile Screens)
+    </text>
+    <rect x="1270" y="5" width="165" height="26" rx="13" fill="#4F46E5" fill-opacity="0.25" stroke="#6366F1" stroke-width="1" />
+    <text x="1284" y="22" font-family="'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#A5B4FC" font-weight="700">Complete UI Journey</text>
+    <text x="0" y="48" font-family="'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">
+      End-to-End User Experience: Authentication Lifecycle, Catalog Discovery, Checkout Pipeline, Order Logistics &amp; Profile Hub
+    </text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 1: ONBOARDING & AUTHENTICATION (Screens 01-05) (x: 45, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(45, 88)">
+    <rect x="0" y="0" width="345" height="865" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <!-- Header -->
+    <rect x="0" y="0" width="345" height="42" rx="14" fill="url(#col1Grad)" fill-opacity="0.25" />
+    <rect x="0" y="30" width="345" height="12" fill="url(#col1Grad)" fill-opacity="0.25" />
+    <circle cx="20" cy="21" r="5" fill="#38BDF8" />
+    <text x="34" y="26" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#38BDF8" font-weight="bold">Phase 1: Auth &amp; Onboarding</text>
+    <text x="280" y="26" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">01 - 05</text>
+
+    <g transform="translate(16, 56)">
+      <!-- Screen 01: SplashScreen -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#38BDF8" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#38BDF8" font-weight="bold" text-anchor="middle">01</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">SplashScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">App bootstrapping entry point:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Validates local JWT &amp; Firebase session</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Inspects first-time onboarding flag in cache</text>
+      </g>
+
+      <!-- Screen 02: OnboardingScreen -->
+      <g transform="translate(0, 122)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#38BDF8" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#38BDF8" font-weight="bold" text-anchor="middle">02</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">OnboardingScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">First-time introductory walkthrough:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; 3-step value carousel with dot indicator</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; "Get Started" sets flag and navigates to Login</text>
+      </g>
+
+      <!-- Screen 03: LoginScreen -->
+      <g transform="translate(0, 244)">
+        <rect x="0" y="0" width="313" height="125" rx="8" fill="url(#itemBg)" stroke="#38BDF8" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#38BDF8" fill-opacity="0.25" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#38BDF8" font-weight="bold" text-anchor="middle">03</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">LoginScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Customer &amp; Admin login gate:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Email and password with regex validation</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; 1-Tap Google OAuth 2.0 Sign-In button</text>
+        <text x="12" y="110" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Role-based redirect (User -> /home, Admin -> /admin)</text>
+      </g>
+
+      <!-- Screen 04: RegisterScreen -->
+      <g transform="translate(0, 381)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#38BDF8" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#38BDF8" font-weight="bold" text-anchor="middle">04</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">RegisterScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">New account registration:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Name, Email, Phone, Password inputs</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Creates user doc in Firestore /users collection</text>
+      </g>
+
+      <!-- Screen 05: ForgotPasswordScreen -->
+      <g transform="translate(0, 503)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#38BDF8" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#38BDF8" font-weight="bold" text-anchor="middle">05</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">ForgotPasswordScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Password recovery link dispatcher:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; FirebaseAuth password reset email API</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Success confirmation and redirect to login</text>
+      </g>
+
+      <!-- Phase 1 Footer Badge -->
+      <g transform="translate(0, 630)">
+        <rect x="0" y="0" width="313" height="40" rx="6" fill="#0284C7" fill-opacity="0.12" stroke="#0284C7" stroke-width="0.8" />
+        <text x="12" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#38BDF8" font-weight="bold">
+          [Auth Guard] GoRouter automatic redirection
+        </text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 2: DISCOVERY & CATALOG (Screens 06-11) (x: 410, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(410, 88)">
+    <rect x="0" y="0" width="345" height="865" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <rect x="0" y="0" width="345" height="42" rx="14" fill="url(#col2Grad)" fill-opacity="0.25" />
+    <rect x="0" y="30" width="345" height="12" fill="url(#col2Grad)" fill-opacity="0.25" />
+    <circle cx="20" cy="21" r="5" fill="#34D399" />
+    <text x="34" y="26" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#34D399" font-weight="bold">Phase 2: Discovery &amp; Catalog</text>
+    <text x="280" y="26" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">06 - 11</text>
+
+    <g transform="translate(16, 56)">
+      <!-- Screen 06: MainNavigationScreen -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#10B981" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#10B981" fill-opacity="0.25" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold" text-anchor="middle">06</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">MainNavigationScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Persistent bottom navigation shell:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; 4 primary tabs: Home, Categories, Wishlist, Profile</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Retains scroll state across tabs via IndexedStack</text>
+      </g>
+
+      <!-- Screen 07: HomeScreen -->
+      <g transform="translate(0, 122)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#10B981" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold" text-anchor="middle">07</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">HomeScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Primary customer storefront hub:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Hero carousel banner slider with auto-advance</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Flash sale countdown + 2-column featured grid</text>
+      </g>
+
+      <!-- Screen 08: CategoriesScreen -->
+      <g transform="translate(0, 244)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#10B981" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold" text-anchor="middle">08</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">CategoriesScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Category classification browser:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Full-screen grid of retail category cards</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Category item counts &amp; subcategory badges</text>
+      </g>
+
+      <!-- Screen 09: CategoryProductsScreen -->
+      <g transform="translate(0, 366)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#10B981" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold" text-anchor="middle">09</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">CategoryProductsScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Filtered catalog listing:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Real-time query filtered by categoryId</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Sort by Price (Low/High), Rating &amp; Newest</text>
+      </g>
+
+      <!-- Screen 10: ProductDetailScreen -->
+      <g transform="translate(0, 488)">
+        <rect x="0" y="0" width="313" height="125" rx="8" fill="url(#itemBg)" stroke="#10B981" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#10B981" fill-opacity="0.25" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold" text-anchor="middle">10</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">ProductDetailScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Comprehensive product view:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Multi-image slider with pinch-zoom</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Color &amp; size variant selector matrix</text>
+        <text x="12" y="110" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Stock chip, reviews summary, "Add to Cart" CTA</text>
+      </g>
+
+      <!-- Screen 11: SearchScreen -->
+      <g transform="translate(0, 625)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#10B981" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold" text-anchor="middle">11</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">SearchScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Real-time product discovery:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Debounced live search input (300ms)</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Recent search query chips &amp; modal filter</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 3: CART & CHECKOUT PIPELINE (Screens 12-17) (x: 775, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(775, 88)">
+    <rect x="0" y="0" width="345" height="865" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <rect x="0" y="0" width="345" height="42" rx="14" fill="url(#col3Grad)" fill-opacity="0.25" />
+    <rect x="0" y="30" width="345" height="12" fill="url(#col3Grad)" fill-opacity="0.25" />
+    <circle cx="20" cy="21" r="5" fill="#FBBF24" />
+    <text x="34" y="26" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#FBBF24" font-weight="bold">Phase 3: Cart &amp; Checkout</text>
+    <text x="280" y="26" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">12 - 17</text>
+
+    <g transform="translate(16, 56)">
+      <!-- Screen 12: WishlistScreen -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#FBBF24" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FBBF24" font-weight="bold" text-anchor="middle">12</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">WishlistScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Saved favorites collection:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Real-time synchronized user wishlist stream</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; 1-Tap "Move to Cart" button &amp; delete action</text>
+      </g>
+
+      <!-- Screen 13: CartScreen -->
+      <g transform="translate(0, 122)">
+        <rect x="0" y="0" width="313" height="125" rx="8" fill="url(#itemBg)" stroke="#F59E0B" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#FBBF24" fill-opacity="0.25" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FBBF24" font-weight="bold" text-anchor="middle">13</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">CartScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Active shopping bag:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Quantity stepper (+ / -) with instant stock check</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Promo coupon validator &amp; discount deduction</text>
+        <text x="12" y="110" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Invoice summary (Subtotal, 18% GST, Shipping)</text>
+      </g>
+
+      <!-- Screen 14: CheckoutScreen -->
+      <g transform="translate(0, 259)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#FBBF24" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FBBF24" font-weight="bold" text-anchor="middle">14</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">CheckoutScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Multi-step purchase coordinator:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Select delivery speed &amp; payment method</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Triggers Razorpay SDK or Cash on Delivery (COD)</text>
+      </g>
+
+      <!-- Screen 15: AddressSelectionScreen -->
+      <g transform="translate(0, 381)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#FBBF24" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FBBF24" font-weight="bold" text-anchor="middle">15</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">AddressSelectionScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Delivery location picker:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; List of saved user shipping addresses</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Radio button selection &amp; "Add New" trigger</text>
+      </g>
+
+      <!-- Screen 16: AddEditAddressScreen -->
+      <g transform="translate(0, 503)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#FBBF24" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FBBF24" font-weight="bold" text-anchor="middle">16</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">AddEditAddressScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Address creation &amp; update form:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Street, City, State, 6-digit Pincode validator</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; "Set as Default" toggle &amp; Firestore sync</text>
+      </g>
+
+      <!-- Screen 17: OrderSuccessScreen -->
+      <g transform="translate(0, 625)">
+        <rect x="0" y="0" width="313" height="110" rx="8" fill="url(#itemBg)" stroke="#10B981" stroke-width="1" />
+        <rect x="12" y="12" width="28" height="24" rx="4" fill="#10B981" fill-opacity="0.2" />
+        <text x="26" y="28" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold" text-anchor="middle">17</text>
+        <text x="48" y="28" font-family="'Segoe UI', sans-serif" font-size="13" fill="#ffffff" font-weight="bold">OrderSuccessScreen</text>
+        <text x="12" y="56" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#CBD5E1">Order confirmation &amp; celebration:</text>
+        <text x="12" y="74" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Lottie checkmark animation &amp; order ID tag</text>
+        <text x="12" y="92" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8">&#8226; Direct action: "Track Order" or "Continue Shopping"</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 4: ORDERS, PROFILE & REVIEWS (Screens 18-24) (x: 1140, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(1140, 88)">
+    <rect x="0" y="0" width="345" height="865" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <rect x="0" y="0" width="345" height="42" rx="14" fill="url(#col4Grad)" fill-opacity="0.25" />
+    <rect x="0" y="30" width="345" height="12" fill="url(#col4Grad)" fill-opacity="0.25" />
+    <circle cx="20" cy="21" r="5" fill="#C084FC" />
+    <text x="34" y="26" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#C084FC" font-weight="bold">Phase 4: Orders &amp; Profile Hub</text>
+    <text x="280" y="26" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">18 - 24</text>
+
+    <g transform="translate(16, 52)">
+      <!-- Screen 18: MyOrdersScreen -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="313" height="96" rx="7" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="10" y="10" width="26" height="22" rx="4" fill="#C084FC" fill-opacity="0.2" />
+        <text x="23" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#C084FC" font-weight="bold" text-anchor="middle">18</text>
+        <text x="44" y="25" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#ffffff" font-weight="bold">MyOrdersScreen</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">Tabbed order history list:</text>
+        <text x="10" y="64" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Tabs: Active, Delivered, Cancelled</text>
+        <text x="10" y="80" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Order tiles with status badge &amp; date</text>
+      </g>
+
+      <!-- Screen 19: OrderDetailScreen -->
+      <g transform="translate(0, 104)">
+        <rect x="0" y="0" width="313" height="96" rx="7" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="10" y="10" width="26" height="22" rx="4" fill="#C084FC" fill-opacity="0.2" />
+        <text x="23" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#C084FC" font-weight="bold" text-anchor="middle">19</text>
+        <text x="44" y="25" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#ffffff" font-weight="bold">OrderDetailScreen</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">Full purchase invoice receipt:</text>
+        <text x="10" y="64" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Purchased items list, prices, quantities</text>
+        <text x="10" y="80" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Courier tracking ID &amp; Cancel Order action</text>
+      </g>
+
+      <!-- Screen 20: OrderTrackingScreen -->
+      <g transform="translate(0, 208)">
+        <rect x="0" y="0" width="313" height="96" rx="7" fill="url(#itemBg)" stroke="#8B5CF6" stroke-width="1" />
+        <rect x="10" y="10" width="26" height="22" rx="4" fill="#C084FC" fill-opacity="0.25" />
+        <text x="23" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#C084FC" font-weight="bold" text-anchor="middle">20</text>
+        <text x="44" y="25" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#ffffff" font-weight="bold">OrderTrackingScreen</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">Visual live milestone tracker:</text>
+        <text x="10" y="64" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; 5-step vertical animated stepper</text>
+        <text x="10" y="80" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Pending -> Confirmed -> Packed -> Shipped -> Delivered</text>
+      </g>
+
+      <!-- Screen 21: ProfileScreen -->
+      <g transform="translate(0, 312)">
+        <rect x="0" y="0" width="313" height="96" rx="7" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="10" y="10" width="26" height="22" rx="4" fill="#C084FC" fill-opacity="0.2" />
+        <text x="23" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#C084FC" font-weight="bold" text-anchor="middle">21</text>
+        <text x="44" y="25" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#ffffff" font-weight="bold">ProfileScreen</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">Account overview &amp; preferences:</text>
+        <text x="10" y="64" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; User avatar, name, email &amp; role indicator</text>
+        <text x="10" y="80" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Dark/Light mode switcher &amp; logout</text>
+      </g>
+
+      <!-- Screen 22: EditProfileScreen -->
+      <g transform="translate(0, 416)">
+        <rect x="0" y="0" width="313" height="96" rx="7" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="10" y="10" width="26" height="22" rx="4" fill="#C084FC" fill-opacity="0.2" />
+        <text x="23" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#C084FC" font-weight="bold" text-anchor="middle">22</text>
+        <text x="44" y="25" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#ffffff" font-weight="bold">EditProfileScreen</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">Profile modification screen:</text>
+        <text x="10" y="64" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; ImagePicker camera / gallery photo upload</text>
+        <text x="10" y="80" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Updates Firebase user profile &amp; Firestore</text>
+      </g>
+
+      <!-- Screen 23: NotificationsScreen -->
+      <g transform="translate(0, 520)">
+        <rect x="0" y="0" width="313" height="96" rx="7" fill="url(#itemBg)" stroke="#334155" stroke-width="1" />
+        <rect x="10" y="10" width="26" height="22" rx="4" fill="#C084FC" fill-opacity="0.2" />
+        <text x="23" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#C084FC" font-weight="bold" text-anchor="middle">23</text>
+        <text x="44" y="25" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#ffffff" font-weight="bold">NotificationsScreen</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">Push notification alerts history:</text>
+        <text x="10" y="64" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Transactional order status updates</text>
+        <text x="10" y="80" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Promotional flash sale announcement feed</text>
+      </g>
+
+      <!-- Screen 24: AddReviewScreen -->
+      <g transform="translate(0, 624)">
+        <rect x="0" y="0" width="313" height="96" rx="7" fill="url(#itemBg)" stroke="#10B981" stroke-width="1" />
+        <rect x="10" y="10" width="26" height="22" rx="4" fill="#10B981" fill-opacity="0.25" />
+        <text x="23" y="25" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#34D399" font-weight="bold" text-anchor="middle">24</text>
+        <text x="44" y="25" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#ffffff" font-weight="bold">AddReviewScreen</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="10" fill="#CBD5E1">Ratings &amp; feedback submission:</text>
+        <text x="10" y="64" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; 5-star interactive rating matrix</text>
+        <text x="10" y="80" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">&#8226; Multi-photo upload to Cloud Storage with review</text>
+      </g>
+    </g>
+  </g>
+</svg>

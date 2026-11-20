@@ -1,0 +1,56 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        firestore.exists(/databases/(default)/documents/users/$(request.auth.uid)) &&
+        firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    function isValidImage() {
+      return request.resource.contentType.matches('image/.*') &&
+             request.resource.size < 10 * 1024 * 1024; // Max 10MB
+    }
+
+    function isSmallImage() {
+      return request.resource.contentType.matches('image/.*') &&
+             request.resource.size < 5 * 1024 * 1024; // Max 5MB
+    }
+
+    // ─── Product images (admin only upload) ────────────────────────────────
+    match /products/{productId}/{fileName} {
+      allow read: if true; // Public
+      allow write: if isAdmin() && isValidImage();
+    }
+
+    // ─── Category images ───────────────────────────────────────────────────
+    match /categories/{categoryId}/{fileName} {
+      allow read: if true;
+      allow write: if isAdmin() && isValidImage();
+    }
+
+    // ─── Banner images ─────────────────────────────────────────────────────
+    match /banners/{bannerId}/{fileName} {
+      allow read: if true;
+      allow write: if isAdmin() && isValidImage();
+    }
+
+    // ─── Profile pictures ──────────────────────────────────────────────────
+    match /profiles/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if request.auth.uid == userId && isSmallImage();
+    }
+
+    // ─── Review images ─────────────────────────────────────────────────────
+    match /reviews/{reviewId}/{fileName} {
+      allow read: if true;
+      allow write: if isAuthenticated() && isSmallImage();
+    }
+  }
+}

@@ -1,0 +1,393 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#16152b" />
+    </linearGradient>
+
+    <!-- Flutter Primary Gradient (from app_colors.dart: Deep Violet to Indigo) -->
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#4338CA" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+
+    <!-- Card Background Gradient -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2438" />
+      <stop offset="100%" stop-color="#151928" />
+    </linearGradient>
+
+    <!-- Mobile Frame Shadow -->
+    <filter id="phoneShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.6" />
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#4F46E5" flood-opacity="0.3" />
+    </filter>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1320" height="800" fill="url(#bg)" />
+
+  <!-- Subtitle and Header Top -->
+  <g transform="translate(60, 30)">
+    <text x="0" y="24" font-family="'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      ShopNexa Admin Management Suite
+    </text>
+    <rect x="460" y="4" width="135" height="26" rx="13" fill="#4F46E5" fill-opacity="0.2" stroke="#6366F1" stroke-width="1" />
+    <text x="472" y="22" font-family="'Segoe UI', Roboto, sans-serif" font-size="12" fill="#818CF8" font-weight="700">Flutter Mobile UI</text>
+    <text x="0" y="48" font-family="'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">
+      Dual Codebase Architecture: Role-based /admin/* Shell with Real-Time Cloud Firestore Sync
+    </text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LEFT PANEL: EXACT FLUTTER MOBILE APP SCREEN (AdminShellScreen + Dashboard) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(60, 95)" filter="url(#phoneShadow)">
+    <!-- Device Outer Body (Modern Smartphone Frame) -->
+    <rect x="0" y="0" width="370" height="660" rx="38" fill="#0d1117" stroke="#334155" stroke-width="3" />
+    <!-- Screen Viewport (Clip to radius) -->
+    <rect x="8" y="8" width="354" height="644" rx="30" fill="#F8FAFC" />
+
+    <!-- Notch / Camera Island -->
+    <rect x="135" y="14" width="100" height="18" rx="9" fill="#000000" />
+    <circle cx="215" cy="23" r="3.5" fill="#1e293b" />
+
+    <!-- 1. SLIVER APP BAR (Gradient from Flutter code: AppColors.primaryGradient) -->
+    <rect x="8" y="8" width="354" height="105" rx="30" fill="url(#primaryGradient)" />
+    <!-- Fix bottom corners of app bar -->
+    <rect x="8" y="80" width="354" height="33" fill="url(#primaryGradient)" />
+
+    <!-- App Bar Icons & Titles -->
+    <text x="24" y="70" font-family="'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ffffff">
+      Admin Dashboard
+    </text>
+    <text x="24" y="88" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" fill="#E0E7FF">
+      04 Oct 2026 • Live Sync
+    </text>
+
+    <!-- Storefront & Notification Actions -->
+    <circle cx="300" cy="74" r="14" fill="#ffffff" fill-opacity="0.15" />
+    <path d="M294 72 L306 72 L304 80 L296 80 Z M293 69 L307 69" stroke="#ffffff" stroke-width="1.6" fill="none" />
+    <circle cx="332" cy="74" r="14" fill="#ffffff" fill-opacity="0.15" />
+    <path d="M328 73 C328 70 336 70 336 73 L337 77 L327 77 Z" stroke="#ffffff" stroke-width="1.6" fill="none" />
+
+    <!-- 2. SCROLLABLE DASHBOARD CONTENT -->
+    <!-- STAT CARDS (ROW 1: Today's Revenue + Monthly Revenue) -->
+    <g transform="translate(18, 122)">
+      <!-- Today's Revenue (Success Green) -->
+      <rect x="0" y="0" width="160" height="70" rx="10" fill="#ffffff" stroke="#E2E8F0" stroke-width="1" />
+      <rect x="8" y="8" width="24" height="24" rx="6" fill="#10B981" fill-opacity="0.15" />
+      <text x="14" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#10B981" font-weight="bold">₹</text>
+      <text x="38" y="20" font-family="'Segoe UI', sans-serif" font-size="10" fill="#64748B" font-weight="600">Today's Revenue</text>
+      <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="16" fill="#0F172A" font-weight="800">₹14,850</text>
+      <text x="10" y="62" font-family="'Segoe UI', sans-serif" font-size="9" fill="#10B981" font-weight="600">12 orders today</text>
+
+      <!-- Monthly Revenue (Primary Violet) -->
+      <g transform="translate(172, 0)">
+        <rect x="0" y="0" width="160" height="70" rx="10" fill="#ffffff" stroke="#E2E8F0" stroke-width="1" />
+        <rect x="8" y="8" width="24" height="24" rx="6" fill="#4F46E5" fill-opacity="0.15" />
+        <path d="M14 24 L18 18 L22 21 L26 14" stroke="#4F46E5" stroke-width="1.8" fill="none" />
+        <text x="38" y="20" font-family="'Segoe UI', sans-serif" font-size="10" fill="#64748B" font-weight="600">Monthly Revenue</text>
+        <text x="10" y="48" font-family="'Segoe UI', sans-serif" font-size="16" fill="#0F172A" font-weight="800">₹2,84,590</text>
+        <text x="10" y="62" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4F46E5" font-weight="600">This month</text>
+      </g>
+    </g>
+
+    <!-- STAT CARDS (ROW 2: Total Orders + Products) -->
+    <g transform="translate(18, 200)">
+      <!-- Total Orders (Info Blue) -->
+      <rect x="0" y="0" width="160" height="66" rx="10" fill="#ffffff" stroke="#E2E8F0" stroke-width="1" />
+      <rect x="8" y="8" width="24" height="24" rx="6" fill="#0284C7" fill-opacity="0.15" />
+      <text x="38" y="20" font-family="'Segoe UI', sans-serif" font-size="10" fill="#64748B" font-weight="600">Total Orders</text>
+      <text x="10" y="46" font-family="'Segoe UI', sans-serif" font-size="16" fill="#0F172A" font-weight="800">184</text>
+      <text x="10" y="58" font-family="'Segoe UI', sans-serif" font-size="9" fill="#0284C7" font-weight="600">8 pending orders</text>
+
+      <!-- Products (Warning Amber) -->
+      <g transform="translate(172, 0)">
+        <rect x="0" y="0" width="160" height="66" rx="10" fill="#ffffff" stroke="#E2E8F0" stroke-width="1" />
+        <rect x="8" y="8" width="24" height="24" rx="6" fill="#F59E0B" fill-opacity="0.15" />
+        <text x="38" y="20" font-family="'Segoe UI', sans-serif" font-size="10" fill="#64748B" font-weight="600">Products</text>
+        <text x="10" y="46" font-family="'Segoe UI', sans-serif" font-size="16" fill="#0F172A" font-weight="800">64</text>
+        <text x="10" y="58" font-family="'Segoe UI', sans-serif" font-size="9" fill="#D97706" font-weight="600">3 low stock</text>
+      </g>
+    </g>
+
+    <!-- WIDE CARD: Total Customers (Purple from Flutter code: 0xFF8B5CF6) -->
+    <g transform="translate(18, 274)">
+      <rect x="0" y="0" width="332" height="42" rx="10" fill="#ffffff" stroke="#E2E8F0" stroke-width="1" />
+      <rect x="10" y="9" width="24" height="24" rx="6" fill="#8B5CF6" fill-opacity="0.15" />
+      <circle cx="22" cy="18" r="4" fill="#8B5CF6" />
+      <path d="M16 27 C16 24 28 24 28 27" stroke="#8B5CF6" stroke-width="1.5" fill="none" />
+      <text x="42" y="20" font-family="'Segoe UI', sans-serif" font-size="11" fill="#64748B" font-weight="600">Total Registered Customers</text>
+      <text x="42" y="34" font-family="'Segoe UI', sans-serif" font-size="12" fill="#8B5CF6" font-weight="700">1,480 Active Users</text>
+      <text x="270" y="26" font-family="'Segoe UI', sans-serif" font-size="14" fill="#0F172A" font-weight="800">1,480</text>
+    </g>
+
+    <!-- ALERT BANNERS (From flutter code: _AlertBanner) -->
+    <g transform="translate(18, 324)">
+      <!-- Pending Orders Alert (Amber) -->
+      <rect x="0" y="0" width="332" height="34" rx="8" fill="#FEF3C7" stroke="#FDE68A" />
+      <circle cx="16" cy="17" r="6" fill="#F59E0B" />
+      <text x="13.5" y="21" font-family="'Segoe UI', sans-serif" font-size="10" fill="#ffffff" font-weight="bold">!</text>
+      <text x="30" y="21" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#92400E" font-weight="700">
+        8 orders waiting for confirmation
+      </text>
+
+      <!-- Low Stock Alert (Red) -->
+      <g transform="translate(0, 40)">
+        <rect x="0" y="0" width="332" height="34" rx="8" fill="#FEE2E2" stroke="#FECACA" />
+        <circle cx="16" cy="17" r="6" fill="#EF4444" />
+        <text x="14" y="21" font-family="'Segoe UI', sans-serif" font-size="9" fill="#ffffff" font-weight="bold">✕</text>
+        <text x="30" y="21" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#991B1B" font-weight="700">
+          3 products low on stock (≤ 10 items)
+        </text>
+      </g>
+    </g>
+
+    <!-- QUICK ACTIONS (From flutter code: _QuickAction 4 items) -->
+    <g transform="translate(18, 406)">
+      <text x="0" y="14" font-family="'Segoe UI', sans-serif" font-size="12" fill="#0F172A" font-weight="800">Quick Actions</text>
+      
+      <!-- Action 1: Add Product -->
+      <g transform="translate(0, 22)">
+        <rect x="0" y="0" width="76" height="58" rx="8" fill="#ffffff" stroke="#E2E8F0" />
+        <circle cx="38" cy="20" r="12" fill="#4F46E5" fill-opacity="0.15" />
+        <text x="34" y="24" font-family="'Segoe UI', sans-serif" font-size="12" fill="#4F46E5" font-weight="bold">+</text>
+        <text x="38" y="46" font-family="'Segoe UI', sans-serif" font-size="9" fill="#0F172A" font-weight="700" text-anchor="middle">Add Product</text>
+      </g>
+
+      <!-- Action 2: Categories -->
+      <g transform="translate(85, 22)">
+        <rect x="0" y="0" width="76" height="58" rx="8" fill="#ffffff" stroke="#E2E8F0" />
+        <circle cx="38" cy="20" r="12" fill="#10B981" fill-opacity="0.15" />
+        <rect x="33" y="15" width="10" height="10" fill="#10B981" rx="2" />
+        <text x="38" y="46" font-family="'Segoe UI', sans-serif" font-size="9" fill="#0F172A" font-weight="700" text-anchor="middle">Categories</text>
+      </g>
+
+      <!-- Action 3: Coupons -->
+      <g transform="translate(170, 22)">
+        <rect x="0" y="0" width="76" height="58" rx="8" fill="#ffffff" stroke="#E2E8F0" />
+        <circle cx="38" cy="20" r="12" fill="#F59E0B" fill-opacity="0.15" />
+        <text x="34" y="24" font-family="'Segoe UI', sans-serif" font-size="10" fill="#F59E0B" font-weight="bold">%</text>
+        <text x="38" y="46" font-family="'Segoe UI', sans-serif" font-size="9" fill="#0F172A" font-weight="700" text-anchor="middle">Coupons</text>
+      </g>
+
+      <!-- Action 4: Banners -->
+      <g transform="translate(255, 22)">
+        <rect x="0" y="0" width="76" height="58" rx="8" fill="#ffffff" stroke="#E2E8F0" />
+        <circle cx="38" cy="20" r="12" fill="#8B5CF6" fill-opacity="0.15" />
+        <rect x="32" y="16" width="12" height="8" rx="1" stroke="#8B5CF6" stroke-width="1.5" fill="none" />
+        <text x="38" y="46" font-family="'Segoe UI', sans-serif" font-size="9" fill="#0F172A" font-weight="700" text-anchor="middle">Banners</text>
+      </g>
+    </g>
+
+    <!-- RECENT ORDERS (From flutter code: _RecentOrderTile) -->
+    <g transform="translate(18, 496)">
+      <text x="0" y="14" font-family="'Segoe UI', sans-serif" font-size="12" fill="#0F172A" font-weight="800">Recent Orders</text>
+      <text x="300" y="14" font-family="'Segoe UI', sans-serif" font-size="10" fill="#4F46E5" font-weight="700">See All</text>
+
+      <!-- Order Item 1 -->
+      <g transform="translate(0, 22)">
+        <rect x="0" y="0" width="332" height="42" rx="8" fill="#ffffff" stroke="#E2E8F0" />
+        <circle cx="20" cy="21" r="10" fill="#F59E0B" fill-opacity="0.15" />
+        <text x="16" y="24" font-family="'Segoe UI', sans-serif" font-size="10" fill="#F59E0B" font-weight="bold">●</text>
+        <text x="38" y="18" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#0F172A" font-weight="700">Rahul Sharma</text>
+        <text x="38" y="32" font-family="'Segoe UI', sans-serif" font-size="9" fill="#64748B">ORD-7910 • 2 items • UPI</text>
+        <text x="280" y="26" font-family="'Segoe UI', sans-serif" font-size="11" fill="#0F172A" font-weight="800">₹2,499</text>
+      </g>
+
+      <!-- Order Item 2 -->
+      <g transform="translate(0, 68)">
+        <rect x="0" y="0" width="332" height="42" rx="8" fill="#ffffff" stroke="#E2E8F0" />
+        <circle cx="20" cy="21" r="10" fill="#10B981" fill-opacity="0.15" />
+        <text x="16" y="24" font-family="'Segoe UI', sans-serif" font-size="10" fill="#10B981" font-weight="bold">✓</text>
+        <text x="38" y="18" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#0F172A" font-weight="700">Pooja Patel</text>
+        <text x="38" y="32" font-family="'Segoe UI', sans-serif" font-size="9" fill="#64748B">ORD-7908 • 1 item • COD</text>
+        <text x="280" y="26" font-family="'Segoe UI', sans-serif" font-size="11" fill="#0F172A" font-weight="800">₹1,199</text>
+      </g>
+    </g>
+
+    <!-- 3. BOTTOM NAVIGATION BAR (Exact 5 items from admin_shell_screen.dart) -->
+    <g transform="translate(8, 595)">
+      <rect x="0" y="0" width="354" height="57" rx="0" fill="#ffffff" stroke="#E2E8F0" stroke-width="1" />
+      
+      <!-- Tab 1: Dashboard (ACTIVE) -->
+      <g transform="translate(20, 10)">
+        <rect x="5" y="2" width="20" height="20" rx="4" fill="#4F46E5" />
+        <text x="15" y="34" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#4F46E5" font-weight="700" text-anchor="middle">Dashboard</text>
+      </g>
+
+      <!-- Tab 2: Products -->
+      <g transform="translate(90, 10)">
+        <rect x="8" y="4" width="16" height="16" rx="2" stroke="#64748B" stroke-width="1.6" fill="none" />
+        <text x="16" y="34" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748B" font-weight="600" text-anchor="middle">Products</text>
+      </g>
+
+      <!-- Tab 3: Orders -->
+      <g transform="translate(160, 10)">
+        <path d="M8 4 L24 4 L22 20 L10 20 Z" stroke="#64748B" stroke-width="1.6" fill="none" />
+        <text x="16" y="34" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748B" font-weight="600" text-anchor="middle">Orders</text>
+      </g>
+
+      <!-- Tab 4: Customers -->
+      <g transform="translate(230, 10)">
+        <circle cx="16" cy="9" r="4" stroke="#64748B" stroke-width="1.6" fill="none" />
+        <path d="M10 18 C10 15 22 15 22 18" stroke="#64748B" stroke-width="1.6" fill="none" />
+        <text x="16" y="34" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748B" font-weight="600" text-anchor="middle">Customers</text>
+      </g>
+
+      <!-- Tab 5: More -->
+      <g transform="translate(300, 10)">
+        <circle cx="9" cy="12" r="1.5" fill="#64748B" />
+        <circle cx="16" cy="12" r="1.5" fill="#64748B" />
+        <circle cx="23" cy="12" r="1.5" fill="#64748B" />
+        <text x="16" y="34" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748B" font-weight="600" text-anchor="middle">More</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- RIGHT PANEL: DETAILED ADMIN ARCHITECTURE & MODULE MAP -->
+  <!-- ========================================================================= -->
+  <g transform="translate(465, 95)">
+    <!-- Top Box: Admin Architecture Engine -->
+    <rect x="0" y="0" width="795" height="175" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <g transform="translate(24, 20)">
+      <rect x="0" y="0" width="30" height="30" rx="8" fill="#4F46E5" fill-opacity="0.3" />
+      <path d="M8 15 L15 8 L22 15 L15 22 Z" fill="#818CF8" />
+      <text x="42" y="20" font-family="'Segoe UI', sans-serif" font-size="16" fill="#ffffff" font-weight="800">
+        Admin Shell Routing &amp; State Orchestration Architecture
+      </text>
+      <text x="0" y="52" font-family="'Segoe UI', sans-serif" font-size="12" fill="#94A3B8" line-height="1.5">
+        ShopNexa embeds the complete Admin Panel directly inside the mobile client using GoRouter shell routes:
+      </text>
+
+      <!-- Architecture Pipeline Nodes -->
+      <g transform="translate(0, 70)">
+        <!-- Node 1 -->
+        <rect x="0" y="0" width="165" height="55" rx="8" fill="#1E293B" stroke="#4F46E5" stroke-width="1" />
+        <text x="12" y="22" font-family="'Segoe UI', sans-serif" font-size="11" fill="#818CF8" font-weight="bold">AdminShellScreen</text>
+        <text x="12" y="40" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">IndexedStack (5 Tabs)</text>
+
+        <path d="M170 28 L190 28" stroke="#6366F1" stroke-width="2" marker-end="url(#arrow)" />
+
+        <!-- Node 2 -->
+        <g transform="translate(195, 0)">
+          <rect x="0" y="0" width="170" height="55" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1" />
+          <text x="12" y="22" font-family="'Segoe UI', sans-serif" font-size="11" fill="#34D399" font-weight="bold">adminStatsProvider</text>
+          <text x="12" y="40" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">FutureProvider (GMV/Orders)</text>
+        </g>
+
+        <path d="M370 28 L390 28" stroke="#10B981" stroke-width="2" />
+
+        <!-- Node 3 -->
+        <g transform="translate(395, 0)">
+          <rect x="0" y="0" width="165" height="55" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1" />
+          <text x="12" y="22" font-family="'Segoe UI', sans-serif" font-size="11" fill="#FBBF24" font-weight="bold">adminOrdersProvider</text>
+          <text x="12" y="40" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">StreamProvider (Live sync)</text>
+        </g>
+
+        <path d="M565 28 L585 28" stroke="#F59E0B" stroke-width="2" />
+
+        <!-- Node 4 -->
+        <g transform="translate(590, 0)">
+          <rect x="0" y="0" width="160" height="55" rx="8" fill="#1E293B" stroke="#06B6D4" stroke-width="1" />
+          <text x="12" y="22" font-family="'Segoe UI', sans-serif" font-size="11" fill="#22D3EE" font-weight="bold">Cloud Firestore</text>
+          <text x="12" y="40" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">Atomic mutations &amp; rules</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Bottom Matrix: 4 Core Feature Panels (From the actual project code) -->
+    <g transform="translate(0, 195)">
+      <!-- Panel 1: Product Management -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="385" height="225" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+        <rect x="18" y="16" width="28" height="28" rx="6" fill="#F59E0B" fill-opacity="0.2" />
+        <text x="56" y="35" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ffffff" font-weight="bold">Products &amp; Inventory CRUD</text>
+        <text x="310" y="34" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#F59E0B" font-weight="bold">/admin/products</text>
+
+        <g transform="translate(18, 56)">
+          <text x="0" y="16" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0" font-weight="600">Screen: AdminProductsScreen &amp; AddEditProduct</text>
+          <text x="0" y="38" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Real-time Firestore stream of all products</text>
+          <text x="0" y="58" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Multi-image selection with ImagePicker &amp; Storage</text>
+          <text x="0" y="78" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Color swatches, sizes &amp; ProductVariant SKU matrix</text>
+          <text x="0" y="98" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Instant active toggle &amp; Low-stock threshold badge (≤10)</text>
+          <text x="0" y="118" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Soft/Hard delete product with confirmation dialog</text>
+          
+          <rect x="0" y="132" width="145" height="22" rx="4" fill="#F59E0B" fill-opacity="0.15" />
+          <text x="8" y="147" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#F59E0B" font-weight="bold">Provider: productServiceProvider</text>
+        </g>
+      </g>
+
+      <!-- Panel 2: Orders Processing Pipeline -->
+      <g transform="translate(410, 0)">
+        <rect x="0" y="0" width="385" height="225" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+        <rect x="18" y="16" width="28" height="28" rx="6" fill="#0284C7" fill-opacity="0.2" />
+        <text x="56" y="35" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ffffff" font-weight="bold">Orders Fulfillment Desk</text>
+        <text x="325" y="34" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#38BDF8" font-weight="bold">/admin/orders</text>
+
+        <g transform="translate(18, 56)">
+          <text x="0" y="16" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0" font-weight="600">Screen: AdminOrdersScreen &amp; AdminOrderDetail</text>
+          <text x="0" y="38" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Filter tabs: All, Pending, Confirmed, Shipped, Delivered</text>
+          <text x="0" y="58" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• 1-Tap status transition buttons with confirmation</text>
+          <text x="0" y="78" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Input courier partner name &amp; tracking number</text>
+          <text x="0" y="98" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Status mutation triggers instant FCM push alert</text>
+          <text x="0" y="118" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Cancel order with reason and auto inventory restock</text>
+
+          <rect x="0" y="132" width="135" height="22" rx="4" fill="#0284C7" fill-opacity="0.15" />
+          <text x="8" y="147" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#38BDF8" font-weight="bold">Provider: adminOrdersProvider</text>
+        </g>
+      </g>
+
+      <!-- Panel 3: Customers Management -->
+      <g transform="translate(0, 240)">
+        <rect x="0" y="0" width="385" height="225" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+        <rect x="18" y="16" width="28" height="28" rx="6" fill="#8B5CF6" fill-opacity="0.2" />
+        <text x="56" y="35" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ffffff" font-weight="bold">Customer Directory &amp; Audit</text>
+        <text x="300" y="34" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#A78BFA" font-weight="bold">/admin/customers</text>
+
+        <g transform="translate(18, 56)">
+          <text x="0" y="16" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0" font-weight="600">Screen: AdminCustomersScreen &amp; CustomerDetail</text>
+          <text x="0" y="38" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Search by Customer Name, Email, or Phone</text>
+          <text x="0" y="58" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Lifetime total orders, spend amount &amp; join date</text>
+          <text x="0" y="78" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Block / Unblock customer switch (isActive: false)</text>
+          <text x="0" y="98" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Audit customer's saved addresses and reviews</text>
+          <text x="0" y="118" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Direct phone dialer and email launcher intent</text>
+
+          <rect x="0" y="132" width="145" height="22" rx="4" fill="#8B5CF6" fill-opacity="0.15" />
+          <text x="8" y="147" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#A78BFA" font-weight="bold">Provider: customerServiceProvider</text>
+        </g>
+      </g>
+
+      <!-- Panel 4: More Modules (Coupons, Banners, Categories) -->
+      <g transform="translate(410, 240)">
+        <rect x="0" y="0" width="385" height="225" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+        <rect x="18" y="16" width="28" height="28" rx="6" fill="#10B981" fill-opacity="0.2" />
+        <text x="56" y="35" font-family="'Segoe UI', sans-serif" font-size="15" fill="#ffffff" font-weight="bold">More Hub (Marketing &amp; Taxonomies)</text>
+        <text x="330" y="34" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#34D399" font-weight="bold">/admin/more</text>
+
+        <g transform="translate(18, 56)">
+          <text x="0" y="16" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#E2E8F0" font-weight="600">Screen: AdminMoreScreen, Categories, Coupons, Banners</text>
+          <text x="0" y="38" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Categories: Reorderable list, add/edit with image icon</text>
+          <text x="0" y="58" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Coupons: Percentage or Flat discount, expiry &amp; usage limit</text>
+          <text x="0" y="78" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Banners: Carousel hero slider with deep-link action URL</text>
+          <text x="0" y="98" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Storefront Switch: 1-Tap navigation back to Customer /home</text>
+          <text x="0" y="118" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8">• Role Security: Strictly guarded by GoRouter redirect</text>
+
+          <rect x="0" y="132" width="135" height="22" rx="4" fill="#10B981" fill-opacity="0.15" />
+          <text x="8" y="147" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#34D399" font-weight="bold">Services: FirestoreServices</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
