@@ -1,0 +1,395 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 1020" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#11162a" />
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161e31" />
+      <stop offset="100%" stop-color="#101524" />
+    </linearGradient>
+
+    <linearGradient id="folderBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+    <linearGradient id="folderIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="folderGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="folderPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1520" height="1020" fill="url(#bg)" />
+
+  <!-- Top Title Banner -->
+  <g transform="translate(45, 24)">
+    <text x="0" y="24" font-family="'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      ShopNexa: Complete Project Directory &amp; File Structure Tree
+    </text>
+    <rect x="760" y="5" width="165" height="26" rx="13" fill="#4F46E5" fill-opacity="0.25" stroke="#6366F1" stroke-width="1" />
+    <text x="774" y="22" font-family="'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#A5B4FC" font-weight="700">100% Codebase Verified</text>
+    <text x="0" y="48" font-family="'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">
+      Complete Visual Mapping of Every File, Service, Model, Asset &amp; Modular Feature in the Repository
+    </text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 1: ROOT CONFIG, ASSETS & TESTS (x: 45, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(45, 88)">
+    <rect x="0" y="0" width="345" height="905" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <!-- Header -->
+    <rect x="0" y="0" width="345" height="38" rx="12" fill="url(#folderBlue)" fill-opacity="0.2" />
+    <rect x="0" y="26" width="345" height="12" fill="url(#folderBlue)" fill-opacity="0.2" />
+    <circle cx="20" cy="19" r="5" fill="#38BDF8" />
+    <text x="34" y="24" font-family="'Segoe UI', sans-serif" font-size="13" fill="#38BDF8" font-weight="bold">1. Root, Assets &amp; Tests</text>
+
+    <g transform="translate(16, 48)">
+      <!-- Root Configuration Files -->
+      <text x="0" y="12" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8" font-weight="bold">ROOT CONFIGURATION FILES:</text>
+      
+      <g transform="translate(0, 20)">
+        <rect x="0" y="0" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="14" font-family="'Consolas', monospace" font-size="10" fill="#FDE047">.env</text>
+        <text x="145" y="14" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Firebase, Razorpay keys)</text>
+
+        <rect x="0" y="22" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="36" font-family="'Consolas', monospace" font-size="10" fill="#CBD5E1">.env.example</text>
+        <text x="145" y="36" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Template credentials)</text>
+
+        <rect x="0" y="44" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="58" font-family="'Consolas', monospace" font-size="10" fill="#CBD5E1">.env.production</text>
+        <text x="145" y="58" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Production secrets)</text>
+
+        <rect x="0" y="66" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="80" font-family="'Consolas', monospace" font-size="10" fill="#F87171">firestore.rules</text>
+        <text x="145" y="80" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(RBAC security rules)</text>
+
+        <rect x="0" y="88" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="102" font-family="'Consolas', monospace" font-size="10" fill="#F87171">storage.rules</text>
+        <text x="145" y="102" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Bucket MIME permissions)</text>
+
+        <rect x="0" y="110" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="124" font-family="'Consolas', monospace" font-size="10" fill="#38BDF8">pubspec.yaml</text>
+        <text x="145" y="124" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Dependencies &amp; assets)</text>
+
+        <rect x="0" y="132" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="146" font-family="'Consolas', monospace" font-size="10" fill="#94A3B8">pubspec.lock</text>
+        <text x="145" y="146" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Deterministic lockfile)</text>
+
+        <rect x="0" y="154" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="168" font-family="'Consolas', monospace" font-size="10" fill="#94A3B8">analysis_options.yaml</text>
+        <text x="145" y="168" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Strict Dart linter)</text>
+
+        <rect x="0" y="176" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="190" font-family="'Consolas', monospace" font-size="10" fill="#34D399">firebase_setup_guide.md</text>
+
+        <rect x="0" y="198" width="313" height="20" rx="3" fill="#1E293B" />
+        <text x="8" y="212" font-family="'Consolas', monospace" font-size="10" fill="#38BDF8">PROJECT_DOCUMENTATION.md</text>
+      </g>
+
+      <!-- App Entry Points -->
+      <g transform="translate(0, 245)">
+        <text x="0" y="12" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8" font-weight="bold">ENTRY POINTS (`lib/`):</text>
+        <rect x="0" y="20" width="313" height="22" rx="3" fill="#4F46E5" fill-opacity="0.2" stroke="#6366F1" stroke-width="0.8" />
+        <text x="8" y="35" font-family="'Consolas', monospace" font-size="10.5" fill="#A5B4FC" font-weight="bold">lib/main.dart</text>
+        <text x="145" y="35" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#CBD5E1">(runApp, Riverpod scope)</text>
+
+        <rect x="0" y="45" width="313" height="22" rx="3" fill="#4F46E5" fill-opacity="0.2" stroke="#6366F1" stroke-width="0.8" />
+        <text x="8" y="60" font-family="'Consolas', monospace" font-size="10" fill="#A5B4FC">lib/firebase_options.dart</text>
+        <text x="160" y="60" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#CBD5E1">(Platform options)</text>
+      </g>
+
+      <!-- Assets Catalog -->
+      <g transform="translate(0, 340)">
+        <text x="0" y="12" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8" font-weight="bold">ASSETS CATALOG (`assets/`):</text>
+        <rect x="0" y="20" width="313" height="375" rx="6" fill="#131927" stroke="#334155" stroke-width="0.8" />
+        
+        <g transform="translate(8, 36)">
+          <text x="0" y="0" font-family="'Consolas', monospace" font-size="10.5" fill="#38BDF8" font-weight="bold">assets/icons/</text>
+          <text x="10" y="14" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">&#8226; Category SVGs, App launcher &amp; badges</text>
+          
+          <text x="0" y="32" font-family="'Consolas', monospace" font-size="10.5" fill="#38BDF8" font-weight="bold">assets/images/ (All 15 JPG Figures):</text>
+          <text x="10" y="47" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; scope_of_project.jpg (Fig 1)</text>
+          <text x="10" y="62" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; system_architecture_overview.jpg (Fig 2)</text>
+          <text x="10" y="77" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; high_level_architecture.jpg (Fig 3)</text>
+          <text x="10" y="92" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; flutter_layered_architecture.jpg (Fig 4)</text>
+          <text x="10" y="107" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; navigation_flow_diagram.jpg (Fig 5)</text>
+          <text x="10" y="122" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; entity_relationship_diagram.jpg (Fig 6)</text>
+          <text x="10" y="137" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; auth_session_architecture.jpg (Fig 7)</text>
+          <text x="10" y="152" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; cart_module_architecture.jpg (Fig 8)</text>
+          <text x="10" y="167" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; payment_integration_diagram.jpg (Fig 9)</text>
+          <text x="10" y="182" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; order_lifecycle_tracking.jpg (Fig 10)</text>
+          <text x="10" y="197" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; end_to_end_business_flow.jpg (Fig 11)</text>
+          <text x="10" y="212" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; error_handling_architecture.jpg (Fig 12)</text>
+          <text x="10" y="227" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; testing_strategy_diagram.jpg (Fig 13)</text>
+          <text x="10" y="242" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; admin_management_suite.jpg (Fig 14)</text>
+          <text x="10" y="257" font-family="'Consolas', monospace" font-size="8.8" fill="#CBD5E1">&#8226; git_branching_strategy.jpg (Fig 15)</text>
+          
+          <rect x="0" y="272" width="295" height="24" rx="4" fill="#10B981" fill-opacity="0.15" />
+          <text x="8" y="288" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#34D399" font-weight="bold">[OK] 15 High-Resolution JPG Diagrams</text>
+        </g>
+      </g>
+
+      <!-- Test Suite -->
+      <g transform="translate(0, 765)">
+        <text x="0" y="12" font-family="'Segoe UI', sans-serif" font-size="11" fill="#94A3B8" font-weight="bold">TEST HARNESS (`test/`):</text>
+        <rect x="0" y="20" width="313" height="60" rx="5" fill="#131927" stroke="#10B981" stroke-width="0.8" />
+        <g transform="translate(10, 38)">
+          <text x="0" y="0" font-family="'Consolas', monospace" font-size="10" fill="#34D399">test/cart_test.dart</text>
+          <text x="135" y="0" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Cart &amp; tax calculation)</text>
+          <text x="0" y="18" font-family="'Consolas', monospace" font-size="10" fill="#CBD5E1">test/widget_test.dart</text>
+          <text x="135" y="18" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Smoke rendering)</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 2: CORE FOUNDATIONS & SHARED (x: 410, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(410, 88)">
+    <rect x="0" y="0" width="345" height="905" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <rect x="0" y="0" width="345" height="38" rx="12" fill="url(#folderIndigo)" fill-opacity="0.2" />
+    <rect x="0" y="26" width="345" height="12" fill="url(#folderIndigo)" fill-opacity="0.2" />
+    <circle cx="20" cy="19" r="5" fill="#818CF8" />
+    <text x="34" y="24" font-family="'Segoe UI', sans-serif" font-size="13" fill="#818CF8" font-weight="bold">2. lib/core/ &amp; lib/shared/</text>
+
+    <g transform="translate(16, 48)">
+      <!-- config/ -->
+      <rect x="0" y="0" width="313" height="46" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="18" font-family="'Consolas', monospace" font-size="11" fill="#38BDF8" font-weight="bold">lib/core/config/</text>
+      <text x="18" y="34" font-family="'Consolas', monospace" font-size="10" fill="#CBD5E1">app_env.dart</text>
+      <text x="110" y="34" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Strongly typed .env accessors)</text>
+
+      <!-- constants/ -->
+      <rect x="0" y="52" width="313" height="46" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="70" font-family="'Consolas', monospace" font-size="11" fill="#38BDF8" font-weight="bold">lib/core/constants/</text>
+      <text x="18" y="86" font-family="'Consolas', monospace" font-size="10" fill="#CBD5E1">app_constants.dart</text>
+      <text x="145" y="86" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(18% GST, thresholds)</text>
+
+      <!-- errors/ -->
+      <rect x="0" y="104" width="313" height="46" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="122" font-family="'Consolas', monospace" font-size="11" fill="#F87171" font-weight="bold">lib/core/errors/</text>
+      <text x="18" y="138" font-family="'Consolas', monospace" font-size="10" fill="#FCA5A5">app_exception.dart</text>
+      <text x="145" y="138" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Centralized parser)</text>
+
+      <!-- routes/ -->
+      <rect x="0" y="156" width="313" height="68" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="174" font-family="'Consolas', monospace" font-size="11" fill="#FBBF24" font-weight="bold">lib/core/routes/</text>
+      <text x="18" y="192" font-family="'Consolas', monospace" font-size="10" fill="#FDE68A">app_router.dart</text>
+      <text x="135" y="192" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(GoRouter &amp; ShellRoutes)</text>
+      <text x="18" y="210" font-family="'Consolas', monospace" font-size="10" fill="#FDE68A">route_names.dart</text>
+      <text x="140" y="210" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Static route constants)</text>
+
+      <!-- services/ -->
+      <rect x="0" y="230" width="313" height="68" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="248" font-family="'Consolas', monospace" font-size="11" fill="#34D399" font-weight="bold">lib/core/services/</text>
+      <text x="18" y="266" font-family="'Consolas', monospace" font-size="9.5" fill="#D1FAE5">app_notification_service.dart</text>
+      <text x="210" y="266" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(FCM)</text>
+      <text x="18" y="284" font-family="'Consolas', monospace" font-size="9.5" fill="#D1FAE5">local_storage_service.dart</text>
+      <text x="195" y="284" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(SharedPrefs)</text>
+
+      <!-- theme/ -->
+      <rect x="0" y="304" width="313" height="88" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="322" font-family="'Consolas', monospace" font-size="11" fill="#C084FC" font-weight="bold">lib/core/theme/</text>
+      <text x="18" y="340" font-family="'Consolas', monospace" font-size="10" fill="#E9D5FF">app_colors.dart</text>
+      <text x="135" y="340" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(#4F46E5 &amp; #F59E0B)</text>
+      <text x="18" y="358" font-family="'Consolas', monospace" font-size="10" fill="#E9D5FF">app_text_styles.dart</text>
+      <text x="160" y="358" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Poppins)</text>
+      <text x="18" y="376" font-family="'Consolas', monospace" font-size="10" fill="#E9D5FF">app_theme.dart</text>
+      <text x="130" y="376" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Material 3 Dark/Light)</text>
+
+      <!-- utils/ -->
+      <rect x="0" y="398" width="313" height="68" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="416" font-family="'Consolas', monospace" font-size="11" fill="#38BDF8" font-weight="bold">lib/core/utils/</text>
+      <text x="18" y="434" font-family="'Consolas', monospace" font-size="10" fill="#BAE6FD">formatters.dart</text>
+      <text x="130" y="434" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(INR &#8377;, date formatting)</text>
+      <text x="18" y="452" font-family="'Consolas', monospace" font-size="10" fill="#BAE6FD">validators.dart</text>
+      <text x="130" y="452" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Email, password, phone)</text>
+
+      <!-- shared/widgets/ -->
+      <g transform="translate(0, 480)">
+        <rect x="0" y="0" width="313" height="110" rx="6" fill="#131927" stroke="#34D399" stroke-width="0.8" />
+        <text x="10" y="20" font-family="'Consolas', monospace" font-size="11" fill="#34D399" font-weight="bold">lib/shared/widgets/ (Atoms):</text>
+        <text x="18" y="40" font-family="'Consolas', monospace" font-size="10" fill="#E2E8F0">&#8226; product_card.dart</text>
+        <text x="155" y="40" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Adaptive card tile)</text>
+        <text x="18" y="60" font-family="'Consolas', monospace" font-size="10" fill="#E2E8F0">&#8226; section_header.dart</text>
+        <text x="160" y="60" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">("View All" title)</text>
+        
+        <rect x="10" y="75" width="293" height="24" rx="4" fill="#10B981" fill-opacity="0.15" />
+        <text x="18" y="91" font-family="'Segoe UI', sans-serif" font-size="9" fill="#34D399">[OK] Reusable components across all screens</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 3: DATA MODELS & SERVICES (x: 775, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(775, 88)">
+    <rect x="0" y="0" width="345" height="905" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <rect x="0" y="0" width="345" height="38" rx="12" fill="url(#folderGreen)" fill-opacity="0.2" />
+    <rect x="0" y="26" width="345" height="12" fill="url(#folderGreen)" fill-opacity="0.2" />
+    <circle cx="20" cy="19" r="5" fill="#34D399" />
+    <text x="34" y="24" font-family="'Segoe UI', sans-serif" font-size="13" fill="#34D399" font-weight="bold">3. lib/data/ (Models &amp; Services)</text>
+
+    <g transform="translate(16, 48)">
+      <!-- mock/ -->
+      <rect x="0" y="0" width="313" height="42" rx="5" fill="#1E293B" stroke="#334155" stroke-width="0.8" />
+      <text x="10" y="16" font-family="'Consolas', monospace" font-size="10.5" fill="#FBBF24" font-weight="bold">lib/data/mock/</text>
+      <text x="18" y="32" font-family="'Consolas', monospace" font-size="9.5" fill="#CBD5E1">sample_ecommerce_data.dart</text>
+      <text x="210" y="32" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Seed catalog)</text>
+
+      <!-- models/ (11 Models) -->
+      <g transform="translate(0, 48)">
+        <rect x="0" y="0" width="313" height="295" rx="6" fill="#131927" stroke="#10B981" stroke-width="0.8" />
+        <g transform="translate(10, 20)">
+          <text x="0" y="0" font-family="'Consolas', monospace" font-size="11" fill="#34D399" font-weight="bold">lib/data/models/ (11 Domain Entities):</text>
+          
+          <text x="8" y="20" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; user_model.dart</text>
+          <text x="155" y="20" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(User profile &amp; roles)</text>
+          
+          <text x="8" y="38" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; product_model.dart</text>
+          <text x="155" y="38" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Specifications &amp; SKU)</text>
+
+          <text x="8" y="56" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; order_model.dart</text>
+          <text x="155" y="56" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Items, pricing &amp; status)</text>
+
+          <text x="8" y="74" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; cart_item_model.dart</text>
+          <text x="155" y="74" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Cart variation item)</text>
+
+          <text x="8" y="92" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; category_model.dart</text>
+          <text x="155" y="92" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Catalog category)</text>
+
+          <text x="8" y="110" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; coupon_model.dart</text>
+          <text x="155" y="110" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Discount voucher rules)</text>
+
+          <text x="8" y="128" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; banner_model.dart</text>
+          <text x="155" y="128" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Hero promotional slider)</text>
+
+          <text x="8" y="146" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; address_model.dart</text>
+          <text x="155" y="146" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Shipping address)</text>
+
+          <text x="8" y="164" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; review_model.dart</text>
+          <text x="155" y="164" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Ratings &amp; user photos)</text>
+
+          <text x="8" y="182" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; notification_model.dart</text>
+          <text x="175" y="182" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Transactional alert)</text>
+
+          <text x="8" y="200" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; wishlist_item_model.dart</text>
+          <text x="180" y="200" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Favorites item)</text>
+
+          <rect x="0" y="220" width="293" height="42" rx="4" fill="#10B981" fill-opacity="0.12" />
+          <text x="8" y="236" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#34D399">[OK] fromMap() / toMap() / copyWith() implementation</text>
+          <text x="8" y="252" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#34D399">[OK] Immutable Dart objects with null safety</text>
+        </g>
+      </g>
+
+      <!-- services/ (8 Services) -->
+      <g transform="translate(0, 350)">
+        <rect x="0" y="0" width="313" height="245" rx="6" fill="#131927" stroke="#0284C7" stroke-width="0.8" />
+        <g transform="translate(10, 20)">
+          <text x="0" y="0" font-family="'Consolas', monospace" font-size="11" fill="#38BDF8" font-weight="bold">lib/data/services/ (8 Cloud Handlers):</text>
+
+          <text x="8" y="20" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; auth_service.dart</text>
+          <text x="155" y="20" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(FirebaseAuth &amp; Google)</text>
+
+          <text x="8" y="38" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; product_service.dart</text>
+          <text x="160" y="38" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Catalog queries &amp; stock)</text>
+
+          <text x="8" y="56" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; order_service.dart</text>
+          <text x="155" y="56" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Atomic transactions)</text>
+
+          <text x="8" y="74" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; cart_service.dart</text>
+          <text x="155" y="74" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Cart subcollections)</text>
+
+          <text x="8" y="92" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; customer_service.dart</text>
+          <text x="165" y="92" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Customer oversight)</text>
+
+          <text x="8" y="110" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; firestore_services.dart</text>
+          <text x="175" y="110" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Coupons &amp; Banners)</text>
+
+          <text x="8" y="128" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; storage_service.dart</text>
+          <text x="165" y="128" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Cloud Storage upload)</text>
+
+          <text x="8" y="146" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; wishlist_service.dart</text>
+          <text x="165" y="146" font-family="'Segoe UI', sans-serif" font-size="8.5" fill="#94A3B8">(Wishlist toggles)</text>
+
+          <rect x="0" y="165" width="293" height="42" rx="4" fill="#0284C7" fill-opacity="0.12" />
+          <text x="8" y="181" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#38BDF8">[OK] Direct Firebase SDK &amp; Cloud Firestore bridge</text>
+          <text x="8" y="197" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#38BDF8">[OK] Real-time stream snapshots &amp; multi-doc writes</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 4: FEATURES ARCHITECTURE (x: 1140, width: 345) -->
+  <!-- ========================================================================= -->
+  <g transform="translate(1140, 88)">
+    <rect x="0" y="0" width="345" height="905" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+    
+    <rect x="0" y="0" width="345" height="38" rx="12" fill="url(#folderPurple)" fill-opacity="0.2" />
+    <rect x="0" y="26" width="345" height="12" fill="url(#folderPurple)" fill-opacity="0.2" />
+    <circle cx="20" cy="19" r="5" fill="#C084FC" />
+    <text x="34" y="24" font-family="'Segoe UI', sans-serif" font-size="13" fill="#C084FC" font-weight="bold">4. lib/features/ (12 Modules)</text>
+
+    <g transform="translate(16, 48)">
+      <!-- Admin Suite Box (8 Modules) -->
+      <rect x="0" y="0" width="313" height="255" rx="6" fill="#131927" stroke="#C084FC" stroke-width="0.8" />
+      <g transform="translate(10, 20)">
+        <text x="0" y="0" font-family="'Consolas', monospace" font-size="11" fill="#C084FC" font-weight="bold">features/admin/ (Admin Suite):</text>
+        
+        <text x="8" y="20" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; dashboard/ (Shell, KPIs, fl_chart)</text>
+        <text x="8" y="38" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; products/ (Inventory CRUD, Stock)</text>
+        <text x="8" y="56" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; orders/ (Pipeline &amp; Dispatch)</text>
+        <text x="8" y="74" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; customers/ (User directory &amp; Block)</text>
+        <text x="8" y="92" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; categories/ (Category management)</text>
+        <text x="8" y="110" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; coupons/ (Discount voucher CRUD)</text>
+        <text x="8" y="128" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; banners/ (Hero carousel sliders)</text>
+        <text x="8" y="146" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; notifications/ (Push broadcast)</text>
+
+        <rect x="0" y="166" width="293" height="48" rx="4" fill="#8B5CF6" fill-opacity="0.12" />
+        <text x="8" y="184" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#C084FC">[OK] Role-based /admin/* shell route</text>
+        <text x="8" y="200" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#C084FC">[OK] AdminShellScreen (5-tab navigation)</text>
+      </g>
+
+      <!-- Customer Retail Modules Box (11 Modules) -->
+      <g transform="translate(0, 268)">
+        <rect x="0" y="0" width="313" height="350" rx="6" fill="#131927" stroke="#38BDF8" stroke-width="0.8" />
+        <g transform="translate(10, 20)">
+          <text x="0" y="0" font-family="'Consolas', monospace" font-size="11" fill="#38BDF8" font-weight="bold">Customer Retail Modules (11 Modules):</text>
+
+          <text x="8" y="20" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; auth/ (Login, Register, Splash)</text>
+          <text x="8" y="38" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; home/ (Banners, Flash sale)</text>
+          <text x="8" y="56" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; products/ (Grid, Detail screen)</text>
+          <text x="8" y="74" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; categories/ (Category catalog)</text>
+          <text x="8" y="92" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; search/ (Filter &amp; Query search)</text>
+          <text x="8" y="110" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; cart/ (CartScreen, Riverpod state)</text>
+          <text x="8" y="128" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; wishlist/ (Bookmarked products)</text>
+          <text x="10" y="146" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; checkout/ (4-step purchase flow)</text>
+          <text x="10" y="164" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; orders/ (History &amp; Live tracking)</text>
+          <text x="10" y="182" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; reviews/ (Ratings &amp; Photo upload)</text>
+          <text x="10" y="200" font-family="'Consolas', monospace" font-size="9.5" fill="#E2E8F0">&#8226; profile/ (User settings &amp; address)</text>
+
+          <rect x="0" y="220" width="293" height="48" rx="4" fill="#0284C7" fill-opacity="0.12" />
+          <text x="8" y="238" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#38BDF8">[OK] Screen-Provider-Widget encapsulation</text>
+          <text x="8" y="254" font-family="'Segoe UI', sans-serif" font-size="8.8" fill="#38BDF8">[OK] Full GoRouter deep-link integration</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

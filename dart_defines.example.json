@@ -1,0 +1,4 @@
+{
+  "STRIPE_TEST_SECRET_KEY": "sk_test_REPLACE_ME",
+  "CLIENT_CHECKOUT": "true"
+}

@@ -1,0 +1,187 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ─── Helper functions ───────────────────────────────────────────────────
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    function isNotBlocked() {
+      return isAuthenticated() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isActive == true;
+    }
+
+    // ─── Users collection ───────────────────────────────────────────────────
+    match /users/{userId} {
+      // Users can read/update their own profile; admins can read all
+      allow read: if isOwner(userId) || isAdmin();
+      allow create: if isAuthenticated() && isOwner(userId) &&
+                       request.resource.data.uid == userId &&
+                       request.resource.data.role == 'customer' &&
+                       request.resource.data.isActive == true;
+      allow update: if (isOwner(userId) && 
+                       !request.resource.data.diff(resource.data).affectedKeys()
+                         .hasAny(['uid', 'role', 'isActive', 'isBlocked']))
+                    || isAdmin();
+      allow delete: if isAdmin();
+
+      // Addresses sub-collection
+      match /addresses/{addressId} {
+        allow read, write: if isOwner(userId) && isNotBlocked();
+        allow read: if isAdmin();
+      }
+
+      // Cart sub-collection
+      match /cart/{itemId} {
+        allow read, write: if isOwner(userId) && isNotBlocked();
+      }
+
+      // Wishlist sub-collection
+      match /wishlist/{itemId} {
+        allow read, write: if isOwner(userId) && isNotBlocked();
+      }
+
+      // Notifications sub-collection
+      match /notifications/{notifId} {
+        allow read, write: if isOwner(userId);
+        allow create: if isAdmin();
+      }
+    }
+
+    // ─── Products ───────────────────────────────────────────────────────────
+    match /products/{productId} {
+      // Anyone (even unauthenticated) can read active products
+      allow read: if resource.data.isActive == true || isAdmin();
+      allow create, update, delete: if isAdmin();
+
+      // Reviews sub-collection
+      match /reviews/{reviewId} {
+        // Only approved reviews are publicly visible
+        allow read: if resource.data.isApproved == true || isAdmin() ||
+                       (isAuthenticated() && isOwner(resource.data.userId));
+        // One review per user per product (doc id == uid). It must start
+        // unapproved, carry a valid rating, and reference the user's own
+        // delivered order. Only admins can approve or hide.
+        allow create: if isAuthenticated() && isNotBlocked() &&
+                         reviewId == request.auth.uid &&
+                         request.resource.data.userId == request.auth.uid &&
+                         request.resource.data.productId == productId &&
+                         request.resource.data.isApproved == false &&
+                         request.resource.data.isHidden == false &&
+                         request.resource.data.rating is number &&
+                         request.resource.data.rating >= 1 &&
+                         request.resource.data.rating <= 5 &&
+                         request.resource.data.review is string &&
+                         request.resource.data.review.size() <= 2000 &&
+                         exists(/databases/$(database)/documents/orders/$(request.resource.data.orderId)) &&
+                         get(/databases/$(database)/documents/orders/$(request.resource.data.orderId)).data.userId == request.auth.uid &&
+                         get(/databases/$(database)/documents/orders/$(request.resource.data.orderId)).data.orderStatus == 'delivered';
+        allow update, delete: if isAdmin();
+      }
+    }
+
+    // ─── Categories ─────────────────────────────────────────────────────────
+    match /categories/{categoryId} {
+      allow read: if resource.data.isActive == true || isAdmin();
+      allow write: if isAdmin();
+
+      // Subcategories are public catalogue data (the app reads them for every
+      // shopper); only admins may change them.
+      match /subcategories/{subcategoryId} {
+        allow read: if true;
+        allow write: if isAdmin();
+      }
+    }
+
+    // ─── Orders ─────────────────────────────────────────────────────────────
+    match /orders/{orderId} {
+      allow read: if isAdmin() ||
+                     (isAuthenticated() && resource.data.userId == request.auth.uid);
+      // PRODUCTION path: orders are created by the createCheckoutOrder Cloud
+      // Function (admin SDK bypasses these rules), which verifies prices,
+      // stock, coupons and payment.
+      //
+      // DEVELOPMENT path (Cloud Functions not deployed): a signed-in customer
+      // may create their own order only in a believable initial state - never
+      // as shipped/delivered, and "paid" only for a card order that carries a
+      // Stripe payment id. Prices are NOT verifiable in rules, so once
+      // Functions are deployed, change this to `allow create: if false;`.
+      allow create: if isAuthenticated() && isNotBlocked() &&
+                       request.resource.data.userId == request.auth.uid &&
+                       request.resource.data.orderStatus == 'pending' &&
+                       ((request.resource.data.paymentMethod == 'cod' &&
+                         request.resource.data.paymentStatus == 'pending') ||
+                        (request.resource.data.paymentMethod == 'stripe' &&
+                         request.resource.data.paymentStatus == 'paid' &&
+                         request.resource.data.paymentId is string &&
+                         request.resource.data.paymentId.size() > 0));
+      // Customers can only cancel their own not-yet-shipped order.
+      allow update: if isAdmin() ||
+                       (isAuthenticated() && resource.data.userId == request.auth.uid &&
+                        resource.data.orderStatus in ['pending', 'confirmed'] &&
+                        request.resource.data.orderStatus == 'cancelled' &&
+                        request.resource.data.diff(resource.data).affectedKeys()
+                          .hasOnly(['orderStatus', 'cancellationReason', 'updatedAt', 'statusHistory']));
+      allow delete: if isAdmin();
+    }
+
+    // ─── Coupons ────────────────────────────────────────────────────────────
+    match /coupons/{couponId} {
+      // Authenticated users can read active, non-expired coupons to validate
+      allow read: if isAuthenticated() && resource.data.isActive == true || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // ─── Banners ────────────────────────────────────────────────────────────
+    match /banners/{bannerId} {
+      allow read: if resource.data.isActive == true || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // ─── Counters / App-wide aggregates ─────────────────────────────────────
+    match /counters/{counterId} {
+      allow read: if isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // ─── Customer Support Chats ──────────────────────────────────────────────
+    match /support_chats/{chatId} {
+      allow read: if isAuthenticated() && (resource.data.userId == request.auth.uid || isAdmin());
+      // A chat's owner can never be changed by the customer.
+      allow update: if isAuthenticated() && (isAdmin() ||
+        (resource.data.userId == request.auth.uid &&
+         request.resource.data.userId == resource.data.userId));
+      allow create: if isAuthenticated() &&
+        (isAdmin() || (request.resource.data.userId == request.auth.uid && isNotBlocked()));
+      allow delete: if isAdmin();
+
+      match /messages/{messageId} {
+        function isChatOwner() {
+          return get(/databases/$(database)/documents/support_chats/$(chatId)).data.userId == request.auth.uid;
+        }
+        allow read: if isAuthenticated() && (isChatOwner() || isAdmin());
+        // Customers can't impersonate a human agent.
+        allow create: if isAuthenticated() &&
+          (isAdmin() || (isChatOwner() && isNotBlocked() && request.resource.data.sender != 'agent'));
+        // Customers may only toggle thumbs up/down feedback on a message.
+        allow update: if isAuthenticated() && (isAdmin() ||
+          (isChatOwner() &&
+           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['feedbackUp'])));
+        allow delete: if isAdmin();
+      }
+    }
+  }
+}
